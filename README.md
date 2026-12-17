@@ -483,6 +483,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > E-Commerce platforms.
 
+- <img src="https://incodesk.com/favicon.ico" height="14" alt="IncoDesk Logo" /> **[IncoDesk](https://github.com/yinghang815-create/incodesk-mcp)**<sup><sup>⭐</sup></sup> - Local-first international trade compliance and sourcing MCP server by ChinaBrandPath (`https://incodesk.com/api/mcp`) providing deterministic WCO HS6 tariff lookup, 18-digit China USCC corporate verification, Incoterms 2020 DDP/CIF/FOB landed-cost modeling, and ISO 2859-1 AQL inspection tools.
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
 
